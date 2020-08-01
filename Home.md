@@ -4,7 +4,7 @@ Welcome to the simple-rebase-and-merge-example wiki!
 These are the commands used to create this repository after a new [GitHub repository was created ](https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Create-a-GitHub-repository-with-this-step-by-step-tutorial) with nothing but a README.md file.
 
 
-``
+```
 rm README.md
 git add .
 git commit -m "null"
@@ -39,6 +39,6 @@ git push origin --set-upstream develop
 
 git checkout master
 git push origin --set-upstream master
-``
+```
 
 [![Create GitHub repo](http://img.youtube.com/vi/znRVAvQy5FU/0.jpg)](http://www.youtube.com/watch?v=znRVAvQy5FU "Create a GitHub repository")
